@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Kuza-Market_v3.3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/backend/public/Kuza-Market_v3.3.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
